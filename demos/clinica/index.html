@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clínica Exemplo — Demonstração</title>
+<style>
+:root{--c:#0e8f7e;--d:#10272b}*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:var(--d)}
+.bar{background:#fff7d6;text-align:center;padding:6px;font-size:13px}.w{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;padding:16px 0;align-items:center}nav b{font-size:20px;color:var(--c)}
+.hero{background:linear-gradient(135deg,#e9f7f5,#fff);padding:60px 0}.hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px}
+.btn{display:inline-block;background:var(--c);color:#fff;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin-right:8px}
+.btn.o{background:#25d366}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:40px 0}.c{border:1px solid #dcebe8;border-radius:12px;padding:18px}
+form{display:grid;gap:10px;max-width:420px;padding-bottom:50px}input,textarea,button{padding:12px;font:inherit;border:1px solid #c6d9d6;border-radius:8px}button{background:var(--c);color:#fff;border:0;font-weight:700}
+footer{background:#10272b;color:#cfe;padding:20px;font-size:14px;text-align:center}
+</style></head><body>
+<div class="bar">Site de demonstração — negócio fictício, criado para ilustrar o que podemos fazer.</div>
+<div class="w"><nav><b>Clínica Exemplo</b><span>Seg–Sex 9h–19h</span></nav></div>
+<div class="hero"><div class="w"><h1>Cuidamos de si, perto de si.</h1><p>Consultas de medicina dentária e check-ups, com marcação simples e resposta no mesmo dia.</p>
+<a class="btn" href="#marcar">Marcar consulta</a><a class="btn o" href="#">WhatsApp</a></div></div>
+<div class="w"><div class="g"><div class="c"><h3>Consulta geral</h3><p>Avaliação completa e plano de tratamento.</p></div><div class="c"><h3>Limpeza</h3><p>Higiene oral profissional.</p></div><div class="c"><h3>Urgências</h3><p>Atendimento prioritário em dor aguda.</p></div></div>
+<h2 id="marcar">Marcar consulta</h2>
+<form onsubmit="event.preventDefault();this.innerHTML='<p><b>Pedido recebido (demonstração).</b> Num site real, receberia uma resposta automática e a equipa seria avisada de imediato.</p>'">
+<input required placeholder="Nome"><input required placeholder="Telemóvel"><textarea placeholder="Mensagem" rows="3"></textarea><button>Enviar pedido</button></form></div>
+<footer>Clínica Exemplo (fictícia) · Rua Exemplo 1, Lisboa · Política de privacidade</footer>
+</body></html>

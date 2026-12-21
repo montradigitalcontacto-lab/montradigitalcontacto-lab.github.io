@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tasca Exemplo — Demonstração</title><style>
+:root{--c:#c2410c;--d:#14202b}*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:var(--d)}
+.bar{background:#fff7d6;text-align:center;padding:6px;font-size:13px}.w{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;padding:16px 0;align-items:center}nav b{font-size:20px;color:var(--c)}
+.hero{background:linear-gradient(135deg,#fff1e6,#fff);padding:60px 0}.hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px}
+.btn{display:inline-block;background:var(--c);color:#fff;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin-right:8px}.btn.o{background:#25d366}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:40px 0}.k{border:1px solid #dde3ea;border-radius:12px;padding:18px}
+form{display:grid;gap:10px;max-width:420px;padding-bottom:50px}input,textarea,button{padding:12px;font:inherit;border:1px solid #ccd5de;border-radius:8px}button{background:var(--c);color:#fff;border:0;font-weight:700}
+footer{background:#14202b;color:#dde;padding:20px;font-size:14px;text-align:center}</style></head><body>
+<div class="bar">Site de demonstração — negócio fictício, criado para ilustrar o que podemos fazer.</div>
+<div class="w"><nav><b>Tasca Exemplo</b><span>Ter–Dom 12h–23h</span></nav></div>
+<div class="hero"><div class="w"><h1>Comida portuguesa feita com tempo.</h1><p>Pratos do dia, petiscos e vinhos da região. Reserve a sua mesa em segundos.</p><a class="btn" href="#f">Reservar mesa</a><a class="btn o" href="#">WhatsApp</a></div></div>
+<div class="w"><div class="g"><div class="k"><h3>Prato do dia</h3><p>Atualizado todas as manhãs.</p></div><div class="k"><h3>Menu de grupo</h3><p>Ideal para jantares de empresa e aniversários.</p></div><div class="k"><h3>Take-away</h3><p>Peça por WhatsApp e levante sem esperar.</p></div></div><h2 id="f">Reservar mesa</h2>
+<form onsubmit="event.preventDefault();this.innerHTML='<p><b>Pedido recebido (demonstração).</b> Num site real, receberia resposta automática e a equipa seria avisada de imediato.</p>'">
+<input required placeholder="Nome"><input required placeholder="Telemóvel"><textarea placeholder="Mensagem" rows="3"></textarea><button>Enviar</button></form></div>
+<footer>Tasca Exemplo (fictício) · Rua Exemplo 5, Porto · Política de privacidade</footer></body></html>
